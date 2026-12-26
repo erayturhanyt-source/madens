@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "magarabul",
+  "version": "1.0.0",
+  "name": "Mağara Bul",
+  "description": "Yüklü chunk'larda büyük mağaraları bulur.",
+  "environment": "*",
+  "entrypoints": { "main": ["com.magarabul.Isinlan"], "client": ["com.magarabul.MagaraBul"] },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
